@@ -64,7 +64,7 @@
             # enableZmkStudio = true;
             snippets = [ ];
 
-            zephyrDepsHash = "sha256-NioLnxuiI3gpgB2wAQUg/V/L/yMBlaob2wZtOdVoHDI=";
+            zephyrDepsHash = "sha256-9PSg0/+XBlTk+wFyi6B9r7zHp3un0jnFyvyfrXwj9JU=";
 
             meta = {
               description = "ZMK firmware";
